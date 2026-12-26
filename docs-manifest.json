@@ -2,7 +2,7 @@
   "repo": "smilinTux/capauth",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/capauth --out docs-manifest.json",
   "docs": [
     {
@@ -11,15 +11,15 @@
     },
     {
       "name": "ARCHITECTURE.md",
-      "title": "capauth — Architecture"
+      "title": "ARCHITECTURE"
     },
     {
       "name": "AUTHENTIK_CUSTOM_STAGE.md",
-      "title": "Authentik Custom Stage — Native PGP Challenge-Response"
+      "title": "AUTHENTIK CUSTOM STAGE"
     },
     {
       "name": "AUTHENTIK_DEPLOYMENT_SKSSO.md",
-      "title": "CapAuth Authentik stage — sksso-prod deployment outline"
+      "title": "AUTHENTIK DEPLOYMENT SKSSO"
     },
     {
       "name": "AUTHENTIK_FORGEJO_DEPLOYMENT.md",
@@ -27,7 +27,7 @@
     },
     {
       "name": "AUTHENTIK_STRATEGY_DECISION.md",
-      "title": "Decision Document: Long-Term Strategy for the CapAuth ↔ Authentik Integration"
+      "title": "AUTHENTIK STRATEGY DECISION"
     },
     {
       "name": "CAPAUTH-WEBAUTHN-05-QUALIFICATION.md",
@@ -39,11 +39,11 @@
     },
     {
       "name": "CAPAUTH_OIDC_IDP.md",
-      "title": "CapAuth as an OIDC/OAuth2 Identity Provider"
+      "title": "CAPAUTH OIDC IDP"
     },
     {
       "name": "CLAIMS.md",
-      "title": "CapAuth OIDC Claims Reference"
+      "title": "CLAIMS"
     },
     {
       "name": "COLD_MACHINE_BOOTSTRAP_AND_DR.md",
@@ -51,11 +51,11 @@
     },
     {
       "name": "CRYPTO_SPEC.md",
-      "title": "CapAuth Cryptographic Specification"
+      "title": "CRYPTO SPEC"
     },
     {
       "name": "DELEGATED_CAPABILITIES.md",
-      "title": "Strict delegated capabilities"
+      "title": "DELEGATED CAPABILITIES"
     },
     {
       "name": "DOWNSTREAM_DURABLE_BACKENDS.md",
@@ -67,7 +67,7 @@
     },
     {
       "name": "HUMAN_IDENTITY_SETUP_AND_ROTATION.md",
-      "title": "Human identity setup, recovery, and key rotation"
+      "title": "HUMAN IDENTITY SETUP AND ROTATION"
     },
     {
       "name": "IDENTITY_ESTATE.md",
@@ -75,15 +75,15 @@
     },
     {
       "name": "INTEGRATION_BLUEPRINT.md",
-      "title": "CapAuth Integration Blueprint"
+      "title": "INTEGRATION BLUEPRINT"
     },
     {
       "name": "M0-capauth-api-v1.md",
-      "title": "M0: capauth API v1 Contract Freeze"
+      "title": "M0 Capauth Api V1"
     },
     {
       "name": "M0-capauth-importer-inventory.md",
-      "title": "M0: capauth Importer Inventory (blast-radius map)"
+      "title": "M0 Capauth Importer Inventory"
     },
     {
       "name": "PASSPHRASE_ROTATION.md",
@@ -91,11 +91,11 @@
     },
     {
       "name": "PQC_CAPAUTH_REVISIT.md",
-      "title": "PQC CapAuth Revisit — Identity/Crypto Layer Audit"
+      "title": "PQC CAPAUTH REVISIT"
     },
     {
       "name": "PQC_ROOT_MIGRATION.md",
-      "title": "PQC Root Migration (#3)"
+      "title": "PQC ROOT MIGRATION"
     },
     {
       "name": "PROTOCOL.md",
@@ -103,7 +103,7 @@
     },
     {
       "name": "ROOT_ROTATION_CEREMONY.md",
-      "title": "Sovereign Root-Key Rotation Ceremony"
+      "title": "ROOT ROTATION CEREMONY"
     },
     {
       "name": "SIGN_CHALLENGE.md",
@@ -111,7 +111,7 @@
     },
     {
       "name": "SKDASHBOARD_CONTROL_PLANE_POLICY.md",
-      "title": "SKDashboard control-plane authorization policy"
+      "title": "SKDASHBOARD CONTROL PLANE POLICY"
     },
     {
       "name": "TRUST_GRAPH_COORD_PROJECTION.md",
@@ -119,7 +119,7 @@
     },
     {
       "name": "ZERO_KNOWLEDGE_PROFILE.md",
-      "title": "CapAuth Zero-Knowledge Profile"
+      "title": "ZERO KNOWLEDGE PROFILE"
     },
     {
       "name": "authentik-capauth.md",
